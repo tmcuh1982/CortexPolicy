@@ -1,0 +1,23 @@
+revision = 1
+sites = ["BE", "PL"]
+actions = ["chat", "read", "create", "correct", "delete", "share"]
+scopes = ["public", "private", "agenda", "home", "shared", "home_list", "shared_list", "family_calendar"]
+delivery_actions = ["send", "receive", "receipt", "schedule", "claim"]
+channels = ["deposit", "phone"]
+reasons = ["ALLOWED", "NO_GRANT", "SITE_DENIED", "ACTION_DENIED", "SCOPE_DENIED", "ORIGIN_MISMATCH", "CHANNEL_DENIED"]
+policy_only = ["list_read", "list_write", "common_list_read", "common_list_write", "family_calendar_read"]
+delivery = ["message_send", "message_receive", "message_receipt", "guest_deposit", "reminder_schedule", "reminder_claim"]
+
+[memory]
+person = "person"
+homes = "homes"
+read = "readable_homes"
+write = "writable_homes"
+common = "common"
+common_read = "common_read"
+common_write = "common_write"
+correct = "correctable_homes"
+delete = "deletable_homes"
+share = "shareable_homes"
+common_correct = "common_correct"
+common_delete = "common_delete"

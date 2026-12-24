@@ -320,3 +320,7 @@ charges et les sources de tests référencées dans le dépôt voisin CortexMemo
 Exécuter `sh recette/cp019.sh` depuis ce dépôt avec les quatre environnements
 locaux préparés. Le [procès-verbal](docs/recette-cp019.md) détaille les essais
 croisés, les versions testées, les résultats et les limites de la simulation.
+
+## Proposer un changement
+
+[Demander une évolution ou signaler un bug](https://github.com/tmcuh1982/CortexPolicy/issues/new/choose) ne nécessite aucun fork. Pour proposer du code, consultez le [guide de contribution](CONTRIBUTING.md) et la [feuille de route](ROADMAP.md). Le projet reste sous [licence MIT](LICENSE).
